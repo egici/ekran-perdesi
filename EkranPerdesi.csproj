@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>EkranPerdesi</AssemblyName>
+    <RootNamespace>EkranPerdesi</RootNamespace>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <NoWarn>$(NoWarn);CS8600;CS8601;CS8602;CS8603;CS8604;CS8618;CS8622;CS8625;CS8619;CS8620;CS8629;CS8765;CS8767;CS8714;CS8621;CS8605;WFO5001;CA1416</NoWarn>
+  </PropertyGroup>
+
+  <!-- Surum bilgisi (exe surum kaynagina yazilir) -->
+  <PropertyGroup>
+    <Version>1.2.1</Version>
+    <AssemblyVersion>1.2.1.0</AssemblyVersion>
+    <FileVersion>1.2.1.0</FileVersion>
+    <Product>Ekran Perdesi</Product>
+    <Company>Ekran Perdesi</Company>
+    <AssemblyTitle>EkranPerdesi</AssemblyTitle>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+  </PropertyGroup>
+
+  <!--
+    Yayin: tek dosya, .NET kurulumu gerektirmez (self-contained).
+    1.1.0, tum cerceveyi "composite ReadyToRun" ile yeniden derleyip gomuyordu (EkranPerdesi.r2r.dll = 67 MB)
+    ve sikistirma kullanmiyordu: 129 MB. 1.2.0: yalnizca uygulamanin kendi kodu R2R, paket sikistirilmis,
+    kullanilmayan dil kaynaklari (InvariantGlobalization nedeniyle zaten yuklenmiyor) cikarildi: ~49 MB.
+    Trimming (PublishTrimmed) bilerek KAPALI: Windows Forms trimming'i desteklemiyor.
+  -->
+  <PropertyGroup>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <PublishReadyToRun>true</PublishReadyToRun>
+    <PublishReadyToRunComposite>false</PublishReadyToRunComposite>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+</Project>

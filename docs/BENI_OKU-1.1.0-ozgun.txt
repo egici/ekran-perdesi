@@ -1,0 +1,72 @@
+==================================================
+            EKRAN PERDESI
+==================================================
+
+Ekran Perdesi; ekraninin bir bolumunu karartan bir "perde", monitor basina
+yazilimsal parlaklik/renk ayari ve FancyZones tarzi pencere duzeni (snap)
+sunan kucuk bir Windows yardimci uygulamasidir. Kurulum gerektirmez.
+
+
+--------------------------------------------------
+ NASIL CALISTIRILIR
+--------------------------------------------------
+1) Bu klasordeki   EkranPerdesi.exe   dosyasina cift tikla. Kurulum yok.
+
+2) Windows "Windows PC'nizi korudu" uyarisi cikarsa (uygulama imzasiz oldugu
+   icin normaldir):   "Ek bilgi"  ->  "Yine de calistir"   de.
+
+3) Uygulama gorunur bir pencere ACMAZ. Saatin yanindaki sistem tepsisinde
+   kucuk bir simge olarak calisir. Ayarlar icin o simgeye SAG TIKLA.
+   (Simgeyi goremiyorsan tepsideki  ^  okuna tikla; istersen simgeyi gorev
+   cubuguna surukleyip sabitle.)
+
+
+--------------------------------------------------
+ TEMEL KULLANIM
+--------------------------------------------------
+- Karartma perdesi varsayilan olarak KAPALIDIR.
+  Acmak / kapatmak:  tepsi simgesine CIFT TIKLA  ya da  Ctrl + Alt + P
+- Perde acikken, sag kenardaki tutamaci fareyle surukleyerek genisligini ayarla.
+- Tepsi menusunden: karartilacak ekran, parlaklik, renk temasi, ekran duzeni
+  (izgara) ve davranis ayarlarina ulasabilirsin.
+
+
+--------------------------------------------------
+ KLAVYE KISAYOLLARI
+--------------------------------------------------
+  Ctrl + Alt + P              perdeyi ac / kapat
+  Ctrl + Alt + ( + / - )      parlaklik artir / azalt (tum ekranlar)
+  Ctrl + Alt + Ok tuslari     aktif pencereyi komsu bolgeye tasi
+  Ctrl + Alt + G              pencereleri o ekrana otomatik diz
+  Suruklerken Ctrl (basili)   bolgeler belirir, birakinca pencere oturur
+  Suruklerken cift Ctrl       o ekrandaki pencereleri otomatik diz
+
+
+--------------------------------------------------
+ PENCERE DUZENI (SNAP)
+--------------------------------------------------
+1) Tepsi menusu -> "Ekran duzeni" -> ornegin 2x2 sec.
+2) Bir pencereyi suruklerken Ctrl'yi basili tut; cam bolgeler belirir,
+   istedigin bolgenin uzerinde birak. Pencere oraya oturur.
+
+
+--------------------------------------------------
+ EKSTRA OZELLIKLER
+--------------------------------------------------
+- TEPSI SIMGESI UZERINDE FARE TEKERLEGI: simge gorev cubugunda gorunurken
+  uzerinde tekerlegi cevir -> tum monitorlerin parlakligi birlikte degisir.
+  (Calismazsa simge gizli/^ kutusundadir; gorev cubuguna surukleyip sabitle.)
+- GOZ SAGLIGI: Tepsi menusu -> "Davranis" -> "Goz molasi hatirlaticisi"
+  (her 20 dakikada bir 20-20-20 hatirlatmasi).
+- WINDOWS ILE BASLAT: Tepsi menusu -> "Davranis" -> "Windows ile baslat".
+- Tum ayarlarin kullanici profilinde saklanir; her acilista en son biraktigin
+  haliyle gelir.
+
+
+--------------------------------------------------
+ SISTEM GEREKSINIMI
+--------------------------------------------------
+Windows 10 (20H1 / sürüm 2004) veya Windows 11, 64-bit.
+.NET kurmana GEREK YOK - her sey uygulamanin icine gomuludur.
+
+Iyi kullanimlar!
