@@ -15,10 +15,10 @@ içeren bir **Swift kaynak projesidir**. Windows sürümü macOS'ta çalışamad
   Terminal'de `xcode-select --install`
 
 ## Çalıştırma (en hızlı test)
-1. Bu `EkranPerdesiMac` klasörünü Mac'ine kopyala.
+1. Depodaki `mac` klasörünü Mac'ine kopyala.
 2. Terminal'i aç ve klasöre gir:
    ```
-   cd /klasörün/yolu/EkranPerdesiMac
+   cd /klasörün/yolu/mac
    swift run
    ```
 3. Menü çubuğunda (sağ üstte) bir **ay simgesi** belirir. Tıkla → menü açılır.

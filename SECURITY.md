@@ -7,7 +7,7 @@ Only the latest release receives fixes.
 ## Reporting a vulnerability
 
 Please **do not open a public issue** for security problems. Use GitHub's
-[private vulnerability reporting](../../security/advisories/new) ("Report a vulnerability" on the Security tab) for this repository.
+[private vulnerability reporting](https://github.com/egici/ekran-perdesi/security/advisories/new) ("Report a vulnerability" on the Security tab) for this repository.
 You can expect a first reply within 7 days.
 
 ## Notes
